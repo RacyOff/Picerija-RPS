@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="sl">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Picerija Deset Zvezd – pice, meni in kontakt." name="description"/>
+  <title>
+   Rezervacija | Picerija Deset Zvezd
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <a class="brand" href="domov.html">
+    PICERIJA DESET ZVEZD
+   </a>
+   <nav aria-label="Glavna navigacija" class="navigation">
+    <a href="domov.html">
+     DOMOV
+    </a>
+    <a href="meni.html">
+     MENI
+    </a>
+    <a aria-current="page" href="rezervacija.html">
+     REZERVACIJA
+    </a>
+    <a href="kontakt.html">
+     KONTAKT
+    </a>
+   </nav>
+  </header>
+  <main class="page">
+   <section class="content-center">
+    <div class="white-card contact-card">
+     <h1 class="reservation-title">
+      Rezervacija mize
+     </h1>
+     <p class="reservation-intro">
+      Izpolnite obrazec za rezervacijo mize.
+     </p>
+     <form action="/add.php" id="reservationForm" method="post">
+      <div class="form-field">
+       <label for="res-name">
+        Ime in priimek
+       </label>
+       <input id="res-name" name="name" placeholder="Janez Novak" required=""/>
+      </div>
+      <div class="form-field">
+       <label for="res-email">
+        Email
+       </label>
+       <input id="res-email" name="email" placeholder="janez.novak@gmail.com" required="" type="email"/>
+      </div>
+      <div class="form-field">
+       <label for="res-date">
+        Datum
+       </label>
+       <input id="res-date" name="date" required="" type="date"/>
+      </div>
+      <div class="form-field">
+       <label for="res-time">
+        Ura
+       </label>
+       <input id="res-time" name="time" required="" type="time"/>
+      </div>
+      <div class="form-field">
+       <label for="res-people">
+        Število oseb
+       </label>
+       <input id="res-people" max="30" min="1" name="people" required="" type="number" value="2"/>
+      </div>
+      <button class="submit" type="submit">Shrani rezervacijo</button>
+      
+     </form>
+    </div>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <span>
+    pizzerija deset zvezd d.o.o.
+   </span>
+   <span>
+    Vse pravice pridržane
+   </span>
+  </footer>
+ </body>
+</html>
