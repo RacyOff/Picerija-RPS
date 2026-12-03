@@ -1,0 +1,34 @@
+<!doctype html><html lang="sl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Rezervacija | Deset zvezd</title><link rel="stylesheet" href="style.css"></head><body><header class="site-header"><div class="shell header-inner"><a class="brand" href="domov.html"><span class="brand-mark">✳</span><span>DESET ZVEZD<small>P I C E R I J A</small></span></a><nav aria-label="Glavna navigacija"><a href="domov.html">Domov</a><a href="meni.html">Meni</a><a href="restavracija.html">O nas</a><a href="kontakt.html">Kontakt</a><a href="rezervacija.html" aria-current="page" class="nav-cta">Rezerviraj mizo</a></nav></div></header><main class="shell"><section class="intro"><span class="eyebrow">Obiščite nas</span><h1>Rezervirajte mizo</h1><p>Izpolnite podatke za svojo rezervacijo.</p></section><section class="form-layout"><div class="form-card"><p id="success" class="success" role="status" hidden>Vaša rezervacija je bila uspešno shranjena!</p><form action="/add.php" id="reservationForm" method="post">
+<div class="form-field">
+<label for="res-name">
+        Ime in priimek
+       </label>
+<input id="res-name" name="name" placeholder="Janez Novak" required=""/>
+</div>
+<div class="form-field">
+<label for="res-email">
+        Email
+       </label>
+<input id="res-email" name="email" placeholder="janez.novak@gmail.com" required="" type="email"/>
+</div>
+<div class="form-field">
+<label for="res-date">
+        Datum
+       </label>
+<input id="res-date" name="date" required="" type="date"/>
+</div>
+<div class="form-field">
+<label for="res-time">
+        Ura
+       </label>
+<input id="res-time" name="time" required="" type="time"/>
+</div>
+<div class="form-field">
+<label for="res-people">
+        Število oseb
+       </label>
+<input id="res-people" max="30" min="1" name="people" required="" type="number" value="2"/>
+</div>
+<button class="submit" type="submit">Shrani rezervacijo</button>
+</form></div><aside class="form-aside"><img src="slike/restavracija.jpg" alt="Restavracija"><h2>Dobrodošli pri nas.</h2><p>Izberite datum, uro in število gostov. Veselimo se vašega obiska.</p></aside></section><script>const q=new URLSearchParams(location.search);if(q.get('uspeh')==='1'){document.getElementById('success').hidden=false;history.replaceState({},'',location.pathname);}</script></main><footer><div class="shell footer-inner"><a class="brand" href="domov.html">DESET ZVEZD</a><p>Dobrodošli za našo mizo.</p><div><a href="meni.html">Meni</a> · <a href="rezervacija.html">Rezervacije</a> · <a href="kontakt.html">Kontakt</a></div><small>© Picerija Deset zvezd · Vse pravice pridržane</small></div></footer><script src="piskotki.js"></script>
+</body></html>
